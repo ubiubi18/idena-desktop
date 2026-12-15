@@ -187,7 +187,7 @@
     "react-swipeable": "^7.0.0",
     "reverse-line-reader": "^0.2.6",
     "rlp": "^2.2.2",
-    "semver": "^7.7.2",
+    "semver": "^7.8.6",
     "stackblur-canvas": "^2.5.0",
     "subleveldown": "^6.0.1",
     "tree-kill": "^1.2.2",
